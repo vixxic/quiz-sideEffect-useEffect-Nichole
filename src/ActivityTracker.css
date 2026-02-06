@@ -1,0 +1,65 @@
+body {
+  font-family: "Courier New", Courier, monospace;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fcf0f7;
+  overflow: hidden;
+}
+
+h1,
+p {
+  margin: 0.2em;
+}
+
+p {
+  color: #e94f7c;
+  font-weight: bold;
+}
+
+.activity-tracker-con {
+  background-color: #fef5fa;
+  width: 20em;
+  padding: 1em;
+  box-sizing: border-box;
+  box-shadow: 0 20px 40px rgba(233, 79, 124, 0.25);
+  border-radius: 15px;
+  margin-top: 5em;
+}
+
+.tittle {
+  color: #e06a85;
+  text-align: center;
+}
+
+.counter-con,
+.timer-con {
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(233, 79, 124, 0.15);
+  padding: 1em;
+  box-sizing: border-box;
+  margin: 0.7em 0 0.7em 0;
+}
+
+.increase-btn,
+.tracking-btn {
+  box-shadow: 0 5px 15px rgba(233, 79, 124, 0.4);
+  border-radius: 10px;
+  outline: none;
+  border: none;
+  color: white;
+}
+
+.increase-btn {
+  background: linear-gradient(135deg, #ff8fb1, #ff5f8f);
+  padding: 0.5em 1.5em;
+}
+
+.tracking-btn {
+  background: linear-gradient(135deg, #ff5f8f, #e94f7c);
+  width: 18em;
+  padding: 0.8em;
+  font-size: 1em;
+}
